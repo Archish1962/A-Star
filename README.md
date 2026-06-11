@@ -1,4 +1,8 @@
+
 # A* Pathfinding Visualizer
+
+Demo Video
+https://github.com/user-attachments/assets/75964807-548d-46f3-b4dc-561b01d2b87a
 
 An interactive visualization tool for the A* pathfinding algorithm built with React, TypeScript, and Vite. This project allows users to explore how the A* algorithm searches for the shortest path on real-world road networks from OpenStreetMap.
 
